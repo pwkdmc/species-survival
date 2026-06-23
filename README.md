@@ -1,7 +1,7 @@
 ﻿# Evolutionary Simulator 🧬
 A C++ ecosystem simulation with polymorphic creatures, terrain-based maps, AI-driven behavior, genetic mutation, reproduction, and comprehensive statistics tracking. Features a grid-based world where herbivores, predators, and omnivores interact, evolve, and compete for survival.
 ## 🌟 Overview
-This project models an artificial ecosystem on a 2D grid map with distinct terrain types. Creatures exhibit autonomous behavior — seeking food, hunting prey, finding partners, and reproducing. Offspring inherit traits with random mutation, enabling evolutionary dynamics. The simulation includes weather events, player intervention, save/load functionality, and detailed statistics with population charts.
+This project models an artificial ecosystem on a 2D grid map with distinct terrain types. Creatures exhibit autonomous behavior - seeking food, hunting prey, finding partners, and reproducing. Offspring inherit traits with random mutation, enabling evolutionary dynamics. The simulation includes weather events, player intervention, save/load functionality, and detailed statistics with population charts.
 ## 🧩 Key Features
 ### 🗺️ World & Terrain
 - **5 terrain types**: Forest, Field, Desert, Water, Mountain
@@ -13,7 +13,7 @@ This project models an artificial ecosystem on a 2D grid map with distinct terra
 |------|------|----------|
 | **Herbivore** | Plants only | Seeks nearest plant tile, flees from predators |
 | **Predator** | Herbivores & Omnivores | Hunts weaker creatures, stronger ones fight back |
-| **Omnivore** | Plants + weaker creatures | Opportunistic — eats plants or attacks if stronger |
+| **Omnivore** | Plants + weaker creatures | Opportunistic - eats plants or attacks if stronger |
 ### 🧠 AI Behavior System
 Each creature evaluates its situation and chooses from weighted actions:
 1. **Hungry + food available** → Eat (plants or attack prey)
